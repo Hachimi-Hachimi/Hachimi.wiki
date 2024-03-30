@@ -13,7 +13,7 @@ Tap on Next and choose your preferred translation repo, then tap on Done to save
 
 Hachimi will now prompt you to download a new translation update, click on Yes to start downloading the translation files.
 
-## FAQs
+# FAQs
 - The update just finished installing but everything's still not translated. Why?
 
 The translations may have been installed, but the game hasn't attempted to load the new translations yet. Simply navigate to another screen (that triggers a loading procedure) and you should see translations appearing.
